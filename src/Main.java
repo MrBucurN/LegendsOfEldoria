@@ -1,7 +1,7 @@
 /*
 ==========================================
 Project : Legends of Eldoria
-Version : 0.2
+Version : 0.3
 
 Topics Learned:
 - Variables
@@ -51,21 +51,39 @@ public class Main {
 
         String characterWeapon  = sc.nextLine();
 
+        int health = 100;
+
+        int attack = 10;
+
+        int defense = 5;
+
         System.out.print("Your hero is ready!");
 
         System.out.println("\n");
 
         int startingGold = 500;
 
-        System.out.println("┌──────────────────────────────────────────┐");
+        /*System.out.println("┌──────────────────────────────────────────┐");
         System.out.println("│ Name            : "+characterName+"      │");
         System.out.println("│ Age             : "+characterAge+"       │");
         System.out.println("│ Height          : "+characterHeight+"    │");
         System.out.println("│ Weapon          : "+characterWeapon+"    │");
         System.out.println("│ Gold            : "+startingGold+"       │");
         System.out.println("└──────────────────────────────────────────┘");
-
         System.out.println("\n");
+         */
+
+        System.out.println("==============================\n" +
+                "Name    : " + characterName +"\n" +
+                "Age     : " + characterAge + "\n" +
+                "Weapon  : " + characterWeapon +"\n" +
+                "\n" +
+                "Health  : " + health +"\n" +
+                "Attack  : " + attack + "\n" +
+                "Defense : " + defense +"\n" +
+                "Gold    : " + startingGold + "\n" +
+                "==============================");
+
 
         System.out.println("The road ahead is full of danger...");
         System.out.println("Press ENTER to begin your adventure...");
@@ -75,21 +93,22 @@ public class Main {
         int gold = startingGold;
         int chestGold = 100;
 
-        System.out.println("You continue on your way and come across a forest; do you want to go inside?" +
-                "(yes/no)");
+        System.out.println(
+                "You continue on your journey and come across a mysterious forest.\n" +
+                        "\n" +
+                        "Do you want to enter it? (yes/no)"
+        );
 
         String decision = sc.nextLine();
 
         if (decision.equals("yes")) {
-            System.out.print("Beautiful... you are just like a brave warrior..\n" +
-                    "You walked inside.");
+            System.out.println("You truly have the heart of a warrior.");
             System.out.println("Press ENTER...");
             sc.nextLine();
         }
         else if (decision.equals("no")) {
-            System.out.println("I'm sorry, but you're a coward..\n" +
-                    "You kept walking...");
-            System.out.println("press ENTER...");
+            System.out.println("You decide not to enter the forest.");
+            System.out.println("Press ENTER...");
             sc.nextLine();
         }
 
@@ -107,14 +126,16 @@ public class Main {
         System.out.println("The wind is cold.");
         System.out.println("The trees are silent.");
 
-        System.out.println("As you move forward, you hear footsteps." +
-                "You thought you were alone here.");
+        System.out.println("As you move forward, you hear footsteps.\n" +
+                "\n" +
+                "You thought you were alone...");
         System.out.println("Press ENTER...");
         sc.nextLine();
 
-        System.out.println("You found an old note on the ground while walking." +
-                "Press ENTER to open.");
+        System.out.println("While walking, you find an old note lying on the ground.");
+        System.out.println("Press ENTER to open...");
         sc.nextLine();
+
         System.out.println("Old Note\n" +
                 "\n" +
                 "\"The king disappeared\n" +
@@ -124,30 +145,32 @@ public class Main {
         System.out.println("Press ENTER...");
         sc.nextLine();
 
-        System.out.println("Strange... keep walking.");
+        System.out.println("Strange...\n" +
+                "\n" +
+                "You continue walking.");
         System.out.println("Press ENTER...");
         sc.nextLine();
 
-        System.out.println("You see a man who was following you." +
-                "She ran away as soon as you noticed her.");
+        System.out.println(
+                "You notice a man following you.\n" +
+                        "He runs away as soon as you notice him."
+        );
         System.out.println("Press ENTER...");
         sc.nextLine();
 
         System.out.println("Suddenly, you notice an old treasure chest!\n");
-        System.out.println("Press ENTER...");
-        sc.nextLine();
 
-        System.out.print("Press ENTER to open the chest...");
+        System.out.println("Press ENTER to open the chest...");
         sc.nextLine();
 
         System.out.println("\n*The chest slowly opens...*");
-        System.out.println("✨ You found " + chestGold + " Gold! And a sword!");
+        System.out.println("✨ You found " + chestGold + " Gold! Along with an Iron Sword!");
         System.out.println("Press ENTER...");
         sc.nextLine();
 
         gold += chestGold;
 
-        System.out.println("Current Gold: " + gold + "\n");
+        System.out.println("Current Gold: " + gold + " G\n");
         System.out.println("Do you want to equip it?\n" +
                 "\n" +
                 "(yes/no)?");
@@ -156,6 +179,10 @@ public class Main {
         if (win.equals("yes")) {
             System.out.println("You equipped the Iron Sword.");
             System.out.println("Press ENTER...");
+            attack += 8;
+            System.out.println("Current Attack : " + attack);
+            System.out.println("Press ENTER...");
+
             sc.nextLine();
         }
         else if (win.equals("no")) {
@@ -164,8 +191,12 @@ public class Main {
             sc.nextLine();
         }
 
-        System.out.print("Do you want to leave the forest, or continue the journey?" +
-                "(continue/exit)");
+        System.out.println(
+                "Do you want to leave the forest,\n" +
+                        "or continue exploring?\n" +
+                        "\n" +
+                        "(continue/exit)"
+        );
 
         String leave = sc.nextLine();
 
@@ -174,28 +205,31 @@ public class Main {
             System.out.println("Press ENTER...");
             sc.nextLine();
             System.out.println("END 1/5");
+            System.exit(0);
         }
         else  if (leave.equals("exit")) {
-            System.out.println("The right choice; caves can be dangerous.");
+            System.out.println("A wise choice.\n" +
+                    "\n" +
+                    "The caves can be dangerous.");
             System.out.println("Press ENTER...");
             sc.nextLine();
         }
 
         System.out.println("As you were moving along the road, a sign appeared before you.\n" +
-                "THE MERCHANT'S SHOP----->\n" +
-                "<-----MYSTERIOUS PATH");
-        System.out.println("Which one are you going to?\n" +
-                "(THE MERCHANT'S SHOP/MYSTERIOUS PATH)");
+                "1.THE MERCHANT'S SHOP----->\n" +
+                "<-----MYSTERIOUS PATH 2.");
+        System.out.println("Which path will you choose?\n" +
+                "(1/2)");
 
         String whichOne = sc.nextLine();
 
-        if (whichOne.equals("THE MERCHANT'S SHOP")) {
-            System.out.println("You made your way to THE MERCHANT'S SHOP...");
+        if (whichOne.equals("1")) {
+            System.out.println("You head toward the Merchant's Shop...");
             System.out.println("Press ENTER...");
             sc.nextLine();
         }
-        else if (whichOne.equals("MYSTERIOUS PATH")) {
-            System.out.println("You made your way to MYSTERIOUS PATH...");
+        else if (whichOne.equals("2")) {
+            System.out.println("You head toward the Mysterious Path...");
             System.out.println("Press ENTER...");
             sc.nextLine();
 
@@ -203,8 +237,10 @@ public class Main {
             System.out.println("Press ENTER...");
             sc.nextLine();
 
-            System.out.println("There is a bad feeling inside..." +
-                    "You feel like you're being followed.");
+            System.out.println(
+                    "You have a bad feeling...\n" +
+                            "It feels like someone is following you."
+            );
             System.out.println("Press ENTER...");
             sc.nextLine();
 
@@ -212,28 +248,33 @@ public class Main {
             System.out.println("Press ENTER...");
             sc.nextLine();
 
-            System.out.println("mysterious man: \n" +
+            System.out.println("Mysterious man: \n" +
                     "What are you doing here?");
             System.out.println("Press ENTER...");
             sc.nextLine();
 
-            System.out.println("mysterious man: \n" +
+            System.out.println("Mysterious man: \n" +
                     "Anyway, it doesn't matter.");
             System.out.println("Press ENTER...");
             sc.nextLine();
 
-            System.out.println("mysterious man: \n" +
-                    "Don't wander around here too much..." +
-                    "You might not see pleasant things..");
+            System.out.println("Mysterious man: \n" +
+                    "Don't wander around here for too long...\n" +
+                    "You may witness things you'd rather not see.");
             System.out.println("Press ENTER...");
             sc.nextLine();
 
-            System.out.println("It was strange. He quickly walked away; even though you called out to him, he didn't pay any attention.");
+            System.out.println("That was strange...\n" +
+                    "\n" +
+                    "He quickly disappeared into the darkness.");
             System.out.println("Press ENTER...");
             sc.nextLine();
 
-            System.out.println("What are you going to do now? Are you continuing on your way?\n" +
-                    "continue/go back");
+            System.out.println(
+                    "What will you do now?\n" +
+                            "\n" +
+                            "(continue/go back)"
+            );
 
             String forward = sc.nextLine();
             
@@ -242,8 +283,8 @@ public class Main {
                 System.out.println("Press ENTER...");
                 sc.nextLine();
             }
-            else if (forward.equals("come back")) {
-                System.out.println("You're coming back fast.");
+            else if (forward.equals("go back")) {
+                System.out.println("You quickly head back.");
                 System.out.println("Press ENTER...");
                 sc.nextLine();
             }
@@ -291,8 +332,8 @@ public class Main {
         System.out.println("Press ENTER...");
         sc.nextLine();
         System.out.println("Merchant:\n" +
-                "\"How was your trip?\n" +
-                "You look tired");
+                "\"How was your journey?\n" +
+                "You look tired.");
         sc.nextLine();
         System.out.println("Press ENTER...");
         System.out.println("Merchant: \n" +
@@ -304,20 +345,101 @@ public class Main {
         System.out.println("Press ENTER...");
         sc.nextLine();
 
-        System.out.println("(Displays the merchant's products.)");
+        System.out.println("The merchant shows you his wares.");
 
         System.out.println("====================================");
-        System.out.println("Sword  - " + sword + " Gold");
-        System.out.println("Shield - " + shield + " Gold");
-        System.out.println("Mace   - " + mace + " Gold");
-        System.out.println("Spear  - " + spear + " Gold");
+        System.out.println("Sword  - (+8 ATK) " + sword + " Gold");
+        System.out.println("Shield - (+6 DEF) " + shield + " Gold");
+        System.out.println("Mace   - (+5 ATK  +1 DEF) " + mace + " Gold");
+        System.out.println("Spear  - (+12 ATK) " + spear + " Gold");
         System.out.println("=====================================");
 
-        System.out.println("\n(Weapon selection will be available in a future update.)");
+        System.out.println("Merchant: \n" +
+                "Which one do you want? : ");
+        String purchased = sc.nextLine();
+
+        switch(purchased){
+            case "sword":
+                if (gold >= sword) {
+                    gold -= sword;
+                    attack += 8;
+                    System.out.println("You purchased a Sword!");
+                    System.out.println("Attack +8");
+                    characterWeapon = "Sword";
+                    System.out.println("Current Gold: " + gold);
+                    System.out.println("Press ENTER...");
+                    sc.nextLine();
+                }
+                else {
+                    System.out.println("You don't have enough gold.");
+                }
+                break;
+
+            case "shield":
+                if (gold >= shield) {
+                    gold -= shield;
+                    defense += 6;
+                    System.out.println("You purchased a Shield!");
+                    System.out.println("defense +6");
+                    System.out.println("Current Gold: " + gold);
+                    System.out.println("Press ENTER...");
+                    sc.nextLine();
+                }
+                else {
+                    System.out.println("You don't have enough gold.");
+                }
+                break;
+            case "mace":
+                if (gold >= mace) {
+                    gold -= mace;
+                    attack += 5;
+                    defense += 1;
+                    System.out.println("You purchased a mace!");
+                    System.out.println("Attack +5");
+                    System.out.println("defense +1");
+                    characterWeapon = "mace";
+                    System.out.println("Current Gold: " + gold);
+                    System.out.println("Press ENTER...");
+                    sc.nextLine();
+                }
+                else {
+                    System.out.println("You don't have enough gold.");
+                }
+                break;
+            case "spear":
+                if (gold >= spear) {
+                    gold -= spear;
+                    attack += 12;
+                    System.out.println("You purchased a Spear!");
+                    System.out.println("Attack +12");
+                    System.out.println("Current Gold: " + gold);
+                    characterWeapon = "Spear";
+                    System.out.println("Press ENTER...");
+                    sc.nextLine();
+                }
+                else {
+                    System.out.println("You don't have enough gold.");
+                }
+                break;
+            default:
+                System.out.println("Invalid choice.");
+        }
+
+        System.out.println("==============================\n" +
+                "Name    : " + characterName +"\n" +
+                "Age     : " + characterAge + "\n" +
+                "Weapon  : " + characterWeapon +"\n" +
+                "\n" +
+                "Health  : " + health +"\n" +
+                "Attack  : " + attack + "\n" +
+                "Defense : " + defense +"\n" +
+                "Gold    : " + gold + "\n" +
+                "==============================");
         System.out.println("Press ENTER...");
+
         sc.nextLine();
         System.out.println("==========================================\n" +
-                "        END OF VERSION 0.2\n" +
+                "        END OF VERSION 0.3\n" +
                 "==========================================\n" +
                 "\n" +
                 "Thank you for playing!\n" +
