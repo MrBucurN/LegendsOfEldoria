@@ -1,84 +1,30 @@
-# 🗡️ Legends of Eldoria
+# Legends of Eldoria v0.2
 
-> A text-based RPG adventure game built while learning Java.
+## ✨ New Features
+- Added story choices with multiple paths.
+- Added the Mysterious Path.
+- Added a mysterious stranger encounter.
+- Added the first lore note about the missing king.
+- Added an Iron Sword that players can equip.
+- Added the first ending (Ending 1/5).
 
----
+## 🛠 Improvements
+- Improved the adventure flow.
+- Expanded forest exploration.
+- Added more dialogue and story events.
+- Improved overall code organization and comments.
 
-## 📖 About
+## 🐞 Known Limitations
+- Merchant weapon purchasing is not available yet.
+- Inventory system is not implemented.
+- Combat system is still under development.
+- Choices do not permanently affect future events yet.
 
-Legends of Eldoria is my first Java console project.
+## 🚀 Next Version (v0.3)
+- Weapon purchasing system.
+- Gold spending.
+- Basic inventory system.
+- More story branches.
+- New endings.
 
-The purpose of this project is to practice Java by continuously expanding the game as I learn new programming concepts.
-
-Every new topic I learn will become a new feature in the game.
-
----
-
-## ✨ Current Features
-
-- Character Creation
-- Gold System
-- Treasure Chest
-- Forest Exploration
-- Merchant Dialogue
-- Console RPG Experience
-
----
-
-## 📚 Java Concepts Used
-
-- Variables
-- Scanner
-- User Input
-- Expressions
-- Arithmetic Operators
-- Console Output Formatting
-
----
-
-## 🚀 Roadmap
-
-### Version 0.2
-- Weapon Shop
-- Buy Weapons
-- Gold Spending
-
-### Version 0.3
-- Inventory System
-
-### Version 0.4
-- Player Stats
-
-### Version 0.5
-- Enemy Battles
-
-### Version 0.6
-- Health & Potions
-
-### Version 0.7
-- Save / Load System
-
-### Version 1.0
-- Complete RPG Adventure
-
----
-
-## 🛠 Built With
-
-- Java
-- IntelliJ IDEA
-- Git
-- GitHub
-
----
-
-## 👨‍💻 Author
-
-Berkin Kara
-
-GitHub:
-https://github.com/MrBucurN
-
----
-
-⭐ This project is part of my Java learning journey.
+Thank you for playing Legends of Eldoria!
