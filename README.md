@@ -1,195 +1,96 @@
-# 🏰 Legends of Eldoria
+# 🗡️ Legends of Eldoria
 
->An interactive text-based RPG adventure built in Java.
+> A text-based RPG game built while learning Java.
 
-![Version](https://img.shields.io/badge/version-v0.3-blue)
-![Language](https://img.shields.io/badge/Java-100%25-orange)
-![Status](https://img.shields.io/badge/status-In%20Development-success)
+Legends of Eldoria is my first Java console RPG project.
+I started building this game to practice the Java concepts I learn every day.
 
----
-
-## 📖 About
-
-**Legends of Eldoria** is a console-based RPG developed entirely in Java while learning programming fundamentals.
-
-The project is designed to grow step by step, with every version introducing new Java concepts and gameplay mechanics.
-
-Rather than creating a large project all at once, the goal is to improve the game gradually while learning clean programming practices.
+The project grows with every new topic I study, so each version introduces new gameplay mechanics and improvements.
 
 ---
 
-# ✨ Features
+# Current Version
 
-## Character Creation
+## v0.4
 
-- Create your own hero
-- Choose your name
-- Enter your age
-- Enter your height
-- Select a starting weapon
+### What's New
 
----
-
-## Character Statistics
-
-Every hero has:
-
-- ❤️ Health
-- ⚔️ Attack
-- 🛡 Defense
-- 💰 Gold
-- 🗡 Equipped Weapon
+- 🌲 New Forest storyline
+- 👹 Goblin battles
+- 🧙 Character creation
+- 🎒 Inventory System
+- 👤 Player Menu
+- 🛒 Merchant Shop
+- 🪙 Gold System
+- ⚔️ Weapon upgrades
+- 🗺️ Multiple story choices
+- 📜 Interactive dialogues
 
 ---
 
-## Story System
+# Features
 
-Current story includes:
-
-- Ancient Forest
-- Hidden Treasure Chest
-- Secret Note
-- Mysterious Stranger
+- Character Creation
+- Story System
+- Forest Exploration
 - Merchant Shop
+- Inventory
+- Gold Economy
 - Multiple Choices
 - Different Endings
+- Player Statistics
+- Weapon System
 
 ---
 
-## Treasure System
-
-Explore the forest and discover:
-
-- Gold rewards
-- Iron Sword
-- Equipment upgrades
-
----
-
-## Merchant Shop
-
-Purchase equipment using your gold.
-
-| Item | Bonus | Price |
-|------|-------|------:|
-| Sword | +8 Attack | 120 Gold |
-| Shield | +6 Defense | 100 Gold |
-| Mace | +5 Attack / +1 Defense | 80 Gold |
-| Spear | +12 Attack | 150 Gold |
-
-The player's statistics update automatically after purchasing equipment.
-
----
-
-# 📚 Java Concepts Practiced
+# Java Topics Used
 
 - Variables
-- Data Types
 - Scanner
-- Expressions
-- Arithmetic Operators
-- String Manipulation
+- Strings
 - if / else
 - switch
-- User Input
-- Basic Game Logic
-- Console Output Formatting
+- while
+- do-while
+- Arrays
 
 ---
 
-# 🚀 Current Version
+# Future Plans (v0.5)
 
-## Version 0.3
-
-### Added
-
-- Character statistics
-- Equipment bonuses
-- Merchant Shop
-- Gold spending system
-- Inventory progression
-- Better story dialogues
-- Improved English texts
-- Cleaner code structure
+- ⭐ Experience (XP) System
+- ⭐ Level Up System
+- ⭐ Better Combat
+- ⭐ Enemy Health
+- ⭐ More Quests
+- ⭐ Better Inventory
+- ⭐ Save / Load
+- ⭐ More Locations
+- ⭐ More NPCs
+- ⭐ Boss Fights
 
 ---
 
-# 🛣 Roadmap
+# Why I Built This Project
 
-## Version 0.4
+Instead of solving only small exercises, I wanted to build a real project while learning Java.
 
-Planned features:
+Every new Java topic I learn is added directly into this game.
 
-- Inventory System
-- Multiple purchases
-- Healing Potions
-- Enemy encounters
-- Random events
-- Better shop system
+This repository is a record of my programming journey.
 
 ---
 
-## Future Versions
-
-- Save / Load System
-- Combat System
-- Boss Battles
-- Level System
-- Experience (XP)
-- Skills
-- Armor System
-- Multiple Cities
-- NPC Quests
-- Inventory UI
-- Better Storyline
-- Multiple Endings
-
----
-
-# 🎯 Project Goal
-
-This project is part of my Java learning journey.
-
-Instead of following only tutorials, I'm building a real project while continuously applying new concepts.
-
-Each version represents my progress as a programmer.
-
----
-
-# 🖥 Requirements
-
-- Java 17+
-- IntelliJ IDEA / VS Code
-- Terminal
-
----
-
-# ▶️ Run
-
-```bash
-javac Main.java
-java Main
-```
-
----
-
-# 📈 Development Progress
-
-| Version | Status |
-|----------|--------|
-| v0.1 | ✅ Complete |
-| v0.2 | ✅ Complete |
-| v0.3 | ✅ Complete |
-| v0.4 | 🔄 In Development |
-
----
-
-# 👨‍💻 Author
+# Author
 
 **Berkin Kara**
 
-Learning Java • Backend Development • Building Projects
+Software Development Student 🇹🇷
+
+Learning Java • Spring Boot • German
 
 ---
 
-> Every version makes the adventure—and the developer—stronger.
+Thank you for checking out my project!
+
+More updates are coming soon...
